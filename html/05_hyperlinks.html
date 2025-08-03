@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lanb="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML - Hyperlinks</title>
+    </head>
+    <body>
+        <!-- Os hyperlinks são talvez a principal finalidade das páginas web e o recurso que representa a motivação da própria internet.
+             A sintaxe básica utiliza a tag <A></A> em conjunto com um atributo chamado HREF.
+             Mais informações em: https://www.w3schools.com/html/html_links.asp -->
+        <p>Este é um exemplo de link para <a href="https://www.unidavi.edu.br">uma página externa</a>.
+        </p>
+
+        <!-- O atributo TARGE é muito importante podendo ser:
+             _blank: abre o link em uma nova janela
+             _parent: abre o link na página ou frame
+             _self: força a abertura na janela que foi ativado (padrão)
+             _top: independentemente de frames, o link é aberto sobre toda a página.
+             name: usado para abrir o link em um frame específico
+        -->
+        <p>É possível controlar também a forma como o recurso será aberto/exibido <a href="https://www.unidavi.edu.br" target=“_blank”>
+           como neste caso onde será aberto em uma nova página</a>.
+        </p>
+
+        <!-- Mas os hyperlinks podem ser utilizados para referenciar a qualquer outro elemento externo a página e que esteja acessível ao computador local,
+             como: documentos, músicas, vídeos, animações, etc -->
+        <p>Neste exemplo está sendo aberto um <a href="https://siteunidavi.s3-sa-east-1.amazonaws.com/2019/8/PDI+UNIDAVI+2017-2021+(versao+final).pdf">documento externo</a>.</p>
+
+        <!-- Uma variação especial de hyperlinks são as ÂNCORAS (também conhecidos como BOOKMARKS). Quando usamos o atributo “name” na tag <a> possibilita-nos 
+             fazer com que se vá direto ao conteúdo desejado sem precisar rolar a página.
+             Mais informações em: https://www.w3schools.com/html/html_links_bookmarks.asp
+        -->
+        <p id="topico1">Esse é o tópico 1 na página, ele será refereniado em um hyperlink na própria página</p>
+        
+        <!-- OBS: Ao clicar neste link abaixo, observe como ficará a URL da página no navegador, com o seguinte aspecto:
+             ...05_hyperlinks.html#topico1 -->
+        <p>Já este elemento irá fazer uma referência para o <a href="#topico1">tópico anterior</a>, por meio da tag A.</p>
+    </body>
+</html>

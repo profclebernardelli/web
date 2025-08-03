@@ -1,0 +1,75 @@
+<!-- Existem algumas formas de se utilizar CSS para estilizar conteúdos HTML:
+      1 - inline, onde o estilo é aplicado a um elemento HTML específico.
+      2 - no escopo da página em um bloco <style></style>, ou
+      3 - como um biblioteca de estilos em arquivos de folha de estilo (.css) que são importados nas página HTML
+     
+     O terceiro método é o mais recomendado pois organiza os arquivos de estrutura (html) e representação (estilos css)
+
+     Mais informações em: https://www.w3schools.com/css/default.asp 
+-->
+<!DOCTYPE html>
+<html lanb="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Documento CSS BASE</title>
+
+        <!-- Declaração da TAG style para que possam ser utilizados os estilos CSS dentro da página
+
+             Mais informações sobre a TAG Script: https://www.w3schools.com/tags/tag_style.asp e https://www.w3.org/TR/html401/present/styles.html#h-14.2.3
+        -->
+        <style>
+            p { color:blue;}
+        </style>
+
+
+    </head>
+
+    <body>
+        <!-- 1 - O método inline é o mais simples, porém com o passar do tempo dará mais trabalho pois cada elemento terá uma presentação específica.
+            Mais informações: https://www.w3.org/TR/html401/present/styles.html#h-14.2.2
+        -->
+        <p style="color:red;">Teste de estilo CSS inline no elemento HTML</p>
+
+        <!-- 2 - O método de escopo da página é também bastante utilizado e depende de uma TAG exclusiva chamada STYLE.
+             Essa tag embora normalmente seja declarada no HEADER da página, também pode ser declarada no corpo - isso não é nada legal :)
+            
+            OBS: Neste caso na declaração do estilo CSS acima todos os elementos P da página que não possuem sobrescrita de estilo, irão utilizar o estilo
+            definido para o escopo da página
+
+            Mais informações: https://www.w3.org/TR/html401/present/styles.html#h-14.2.3
+        -->
+        <p>Teste de estilo CSS provido no escopo da página</p>
+
+        <!-- 3 - O terceiro método adiciona os estilos na página HTML providos de um outro arquivo (normalmente com a extensão CSS) que esteja visível/acessível
+             o computador local, isto é, pode (e normalmente é) um aquivo que está no servidor, inclusive em outro domínio.
+             Para este caso é utilizada uma tag chamada LINK
+
+             Mais informações: https://www.w3schools.com/tags/tag_link.asp e https://www.w3schools.com/w3css/w3css_downloads.asp
+        -->
+        <link href="01_base_estilos.css" rel="stylesheet" type="text/css"></link>
+        <h5>Teste de estilo CSS provido de um arquivo externo no elemento HTML</h5>
+
+
+        <html>
+            <head>
+              <style>
+                p.esq {
+                  text-align : left;
+                }
+                p.dir {
+                    text-align : right;
+                }
+              </style>
+            </head>
+            <body>
+                <p class="esq">Esquerdo</p>
+                <p class="dir">Direito</p>
+            
+                <div class="esq">Esquerdo</div>	
+                <div class="dir">Direito</div>
+            </body>
+            </html>
+            
+    </body>
+</html>

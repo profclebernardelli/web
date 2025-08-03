@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lanb="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Documento CSS BASE</title>
+
+        <!-- Declaração da TAG style para que possam ser utilizados os estilos CSS dentro da página
+             Mais informações sobre a TAG Script: https://www.w3schools.com/tags/tag_style.asp e https://www.w3.org/TR/html401/present/styles.html#h-14.2.3
+        -->
+        <style>
+            /*https://www.w3schools.com/cssref/sel_link.php*/
+            a:link {
+                background-color: aqua;
+            }
+            /*https://www.w3schools.com/cssref/sel_visited.php*/
+            a:visited {
+                background-color: blue;
+            }
+            /*https://www.w3schools.com/cssref/sel_active.php*/
+            a:active {
+                background-color: brown;
+            }
+            /*https://www.w3schools.com/cssref/sel_hover.php*/
+            a:hover {
+                background-color: blueviolet;
+            }
+
+            a:hover, a:active {
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 150%;
+                cursor: wait;
+            }
+        </style>
+
+
+    </head>
+
+    <body>
+        <!-- Para poder customizar seletores pode-se utilizar o atributo CLASS das tags HTML nomeando-os para que os estilos sejam aplicados
+            conforme exemplo.
+ 
+            Mais informações: https://www.w3schools.com/css/css_selectors.asp
+        -->
+        <p>Exibe comportamentos difernetes para hyperlinks baseado no evento atual do elemento</p>
+        <a href="https://unidavi.x360.com.br/">Link 1</a>
+        <a href="https://www.unidavi.edu.br/cursos">Link 2</a>
+        <a href="https://www.unidavi.edu.br/bolsasEstudo">Link 3</a>
+        <a href="https://mentor.unidavi.edu.br/">Link 4</a>
+    </body>
+</html>

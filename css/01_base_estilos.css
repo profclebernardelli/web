@@ -1,0 +1,41 @@
+/* 
+Mais informações sobre a forma de comentários em arquivos CSS pode ser obtidas em:
+https://www.w3schools.com/css/css_comments.asp
+*/
+
+/*
+A Sintaxe básica do CSS é aplicada em três elementos fundamentais: Seletor, Propriedade e Valor.
+Ex: seletor { propriedade : valor }
+
+Algumas dicas e padrões sobre CSS/Seletores
+    . (ponto) - geralmente utiliza-se do lado esquerdo uma tag HTML e do lado direito uma string que será utilizada no class da tag HTML
+    , (vírgula) - é utilizada para indicar que um determinado estilo deve ser aplicado a mais de uma tag
+    espaço - define que o estilo somente será aplicado se o elemento da direita for encontrado aninhado dentro do elemento da esquerda.
+    * (coringa) - indica que tanto faz a tag o importante é ter uma tag.
+    . (ponto) , (vírgula) e espaço - pode-se combinar os operadores da forma que for necessário.
+    # - o operador sustenido é utilizado seguido do id do elemento ao qual queremos aplicar o estilo
+    + - operador utilizado para indicar que o estilo deve ser aplicado na tag exatamente descritas na ordem
+    > - operador maior indica que o estilo será aplicado somente se o elemento da direita estiver diretamente dentro daquele que estiver a esquerda.
+
+  Não é necessário o ";", quando existir apenas um atributo.
+
+*/
+
+h4, h5 { 
+    color:green;
+  }
+
+h1 { font-family: Tahoma; }
+
+h1 { 
+    font-family: Verdana; 
+    font-size: 78%; 
+    color: red; 
+  }
+  
+
+/*
+p {
+    color:green;
+}
+*/

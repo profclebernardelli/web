@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lanb="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML - Fieldset</title>
+    </head>
+    <body>
+        <!-- A tag Fieldset é muito utilizada para organização do arranjo de componentes/elementos em tela, como forma de agrupamento deles.
+             Normalmente utilizada em conjunto com formulários               
+
+             Mais informações em: https://www.w3schools.com/tags/tag_fieldset.asp
+        -->
+        <p>Este é um exemplo simples de um formulário organizado com auxilio de um fieldset.</p>
+        <form action="/trata_fieldset.php" method="post">
+          <fieldset>
+            <legend>Pessoa:</legend>
+            <label for="campo_nome">Nome:</label>
+            <input type="text" id="campo_nome" name="campo_nome"><br><br>
+            <label for="campo_sobrenome">Sobrenome:</label>
+            <input type="text" id="campo_sobrenome" name="campo_sobrenome"><br><br>
+            <label for="campo_email">Email:</label>
+            <input type="campo_email" id="campo_email" name="campo_email"><br><br>
+            <label for="campo_nascimento">Data de Nascimento:</label>
+            <input type="date" id="campo_nascimento" name="campo_nascimento"><br><br>
+            <input type="submit" value="Enviar">
+          </fieldset>
+        </form>
+
+      </body>
+
+</html>

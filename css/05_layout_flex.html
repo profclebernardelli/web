@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Flexibilidade de Tamanho</title>
+    <style>
+        .container {
+            display: flex;
+            border: 2px solid #000;
+            padding: 10px;
+            width: 100%;
+        }
+        .item {
+            background-color: #f2f2f2;
+            padding: 20px;
+            margin: 5px;
+            border: 1px solid #000;
+        }
+        .grow {
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Flexibilidade de Tamanho com Flexbox</h2>
+<div class="container">
+    <div class="item">Item 1</div>
+    <div class="item grow">Item 2 (grow)</div>
+    <div class="item">Item 3</div>
+</div>
+
+</body>
+</html>

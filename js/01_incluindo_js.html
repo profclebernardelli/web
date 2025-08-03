@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Formas de Incluir JavaScript na Página Web</title>
+    </head>
+    <body>
+        <!-- Método 1 - JavaScript Interno
+             Utiliza-se a TAG do HTML SCRIPT para incluir algoritmos escritos em JavaScript
+        <button>Clique Aqui - Método 1</button>
+        <script>
+            function CriaParagrafo() {
+                let para = document.createElement("p");
+                para.textContent = "Você clicou no botão - Método 1!";
+                document.body.appendChild(para);
+            }            
+
+            const botoes = document.querySelectorAll("button");
+
+            for (var i=0; i<botoes.length; i++) {
+                botoes[i].addEventListener("click", CriaParagrafo);
+            }
+        </script>
+        -->
+    
+        <!-- Método 2 - JavaScript Externo
+             Utiliza-se a TAG do HTML SCRIPT para incluir algoritmos escritos em JavaScript, com o uso do atributo
+             src com isso apontando o código JavaScript em outro arquivo.
+        -->
+        <button>Clique Aqui - Método 2</button>
+        <script src="01_incluindo_js.js" defer></script>
+        
+
+        <!-- Método 3 - JavaScript In-Line
+             Um código JavaScript é adicionado em um atributo presente em elementos específicos do HTML
+        <script src="01_incluindo_js.js" defer></script>
+        <button onclick="criarParagrafo()">Clique Aqui - Método 3</button>
+        -->
+    </body>
+</html>

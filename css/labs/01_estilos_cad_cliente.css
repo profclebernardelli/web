@@ -1,0 +1,28 @@
+/* Folha de estilos do laboratório 1 */
+
+/* Atribuído diretamente a qualquer elemento do tipo TABLE */
+table { 
+    width: 100%;
+    background-color: rgb(148, 154, 148);
+    border: 0px;
+}
+
+/* Atribuído com base na classe da linha */
+.linha { 
+    font-family: "Arial, Helvetica, sans-serif";
+}
+
+td { 
+    width: 20%;
+} 
+
+/* Atribuído com base em um atributo de elementos do tipo INPUT */
+input[type=text], input[type=email] {
+    background-color: yellow;
+}
+
+fieldset {
+    width: 30%; 
+    font-size: 18px; 
+    margin: 0 auto;
+}

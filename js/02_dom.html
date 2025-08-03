@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <script>
+        // Rodar a função JavaScript após o término da carga da página
+        window.onload = function () {
+                // Criar um elemento HTML tag H1
+                var elementoH1 = document.createElement("h1");
+                // Criar um elemento de Texto
+                var elementoTexto = document.createTextNode("Elemento de Texto");
+                elementoH1.appendChild(elementoTexto);
+                document.body.appendChild(elementoH1);
+        };
+    </script>
+</head>
+<body>
+    <p id="primeiro">Primeiro Parágrafo</p>
+    <p id="segundo">Segundo Parágrafo</p>    
+</body>
+</html>
